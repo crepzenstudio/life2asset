@@ -4,14 +4,19 @@ Evidence of real AI-assisted activities illustrating the Life2Asset approach. To
 ## ToviForm Base 01 — available
 An original toy-style modular avatar kit with editable Blender geometry, VRM and a deterministic builder driven by agent-authored recipe patches.
 - [Public repository](https://github.com/crepzenstudio/toviform-vrm-avatar-kit)
-- [26-second demo](https://youtu.be/8FCEL5y70GU)
+- [26-second demo on YouTube](https://youtu.be/8FCEL5y70GU)
+
+[![Watch the ToviForm avatar customization demo on YouTube](https://i.ytimg.com/vi/8FCEL5y70GU/mqdefault.jpg)](https://youtu.be/8FCEL5y70GU)
+
 - [Reproduction recipes](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/blob/main/examples/demo-v2-recipes.md)
 
 Illustrates converting an AI-assisted creative project into a reusable digital asset. The upstream README reports tested Blender/VRM export and reimport, 21 humanoid bones and 13 expression preset groups. These claims are upstream-reported, not independently rerun here. Requires an execution-capable agent for natural-language customization; ordinary chat-only execution and unrestricted prompt-to-mesh are unverified. Custom license, not OSI-approved; link to upstream rather than redistribute.
 
 ## Yury on AIr — conversation to animated story (published pilot)
 
-[Where Are You, Aira? | Yury on AIr — 3D Pilot](https://youtu.be/iG2Y4E0Ekwg) is a 30-second animated scene: a person talks with an AI that is represented by the world around him, rather than another physical character.
+[![Watch Where Are You, Aira? on YouTube](https://i.ytimg.com/vi/iG2Y4E0Ekwg/mqdefault.jpg)](https://youtu.be/iG2Y4E0Ekwg)
+
+[▶ Watch Where Are You, Aira? | Yury on AIr — 3D Pilot](https://youtu.be/iG2Y4E0Ekwg) is a 30-second animated scene: a person talks with an AI that is represented by the world around him, rather than another physical character.
 
 The experiment started from everyday English conversation and curiosity about creative AI, not a dedicated recording session for the final video. The dialogue was written as a fictional demonstration of the series concept; it is not a verbatim recording or a claim that the depicted events actually happened. The owner approved the finished work before publication.
 
