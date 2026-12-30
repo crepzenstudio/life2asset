@@ -33,7 +33,7 @@ See [feedback and self-maintenance](docs/feedback-loop.md) for evidence-based up
 Reuse mature tools; discover value before generating; publish selectively; preserve privacy; measure incremental human effort and real outcomes. Never assume complete access to past conversations. Never publish private conversations, third-party confidential information or unverified claims. No new paid services are required by the recipes themselves, but provider limits and subscription requirements vary.
 
 ## Roadmap
-Conversation-inspired audio/video, reusable digital assets, and feedback-driven maintenance. These are planned showcase categories, not claims of verified capabilities. Additional public examples will be added after review.
+Conversation-inspired video and reusable digital assets now have individual [published examples](showcases/README.md). General-purpose execution, recurring discovery outcomes, and audience-feedback-driven maintenance remain unverified. Additional public examples will be added after review.
 
 Life2Asset is a working name. This is an independent project, not affiliated with any AI or publishing provider.
 
