@@ -1,5 +1,5 @@
 # Showcases
-Evidence of existing AI-assisted activities that illustrate the Life2Asset approach. These projects predate the framework; do not interpret them as outputs of a tested Life2Asset core runtime.
+Evidence of real AI-assisted activities illustrating the Life2Asset approach. ToviForm predates the framework; the animated pilot is a new practical example. Neither establishes a tested general-purpose Life2Asset runtime.
 
 ## ToviForm Base 01 — available
 An original toy-style modular avatar kit with editable Blender geometry, VRM and a deterministic builder driven by agent-authored recipe patches.
@@ -9,6 +9,20 @@ An original toy-style modular avatar kit with editable Blender geometry, VRM and
 
 Illustrates converting an AI-assisted creative project into a reusable digital asset. The upstream README reports tested Blender/VRM export and reimport, 21 humanoid bones and 13 expression preset groups. These claims are upstream-reported, not independently rerun here. Requires an execution-capable agent for natural-language customization; ordinary chat-only execution and unrestricted prompt-to-mesh are unverified. Custom license, not OSI-approved; link to upstream rather than redistribute.
 
+## Yury on AIr — conversation to animated story (published pilot)
+
+[Where Are You, Aira? | Yury on AIr — 3D Pilot](https://youtu.be/iG2Y4E0Ekwg) is a 30-second animated scene: a person talks with an AI that is represented by the world around him, rather than another physical character.
+
+The experiment started from everyday English conversation and curiosity about creative AI, not a dedicated recording session for the final video. The dialogue was written as a fictional demonstration of the series concept; it is not a verbatim recording or a claim that the depicted events actually happened. The owner approved the finished work before publication.
+
+**Transferable pattern:**
+1. Begin with an ordinary conversation you are authorized to use. Identify a question or idea worth sharing; exclude private details and avoid turning every conversation into content.
+2. Choose one format that adds value. For a short animated scene, draft a self-contained script with a clear premise and label fictionalization separately from fact.
+3. Reuse authorized character assets, scene tools and speech synthesis rather than requiring a new recording. Obtain authorization for voices and other assets; never publish voice models, private conversations or source assets by default.
+4. Build a shot plan, align dialogue, expressions and subtitles, render, inspect the actual result, and revise. Keep the human in charge of the creative direction and release approval.
+5. Publish the approved master and connect it back to the originating project; observe actual audience response before expanding the workflow.
+
+**Evidence and limits:** the pilot is a completed 1080p video with synthetic dialogue, scene changes and subtitles, published on December 31, 2026. The human approved the final work, and YouTube processing and initial policy checks completed. This proves an individual conversation-inspired production workflow, not that arbitrary conversations can automatically become high-quality films, that the public viewer will respond, or that a long-form video has already been validated. The work does not distribute the underlying character, voice assets or production sources; their rights remain separate from Life2Asset's MIT license.
+
 ## Other candidate showcases
 Discovery radar and social publishing: portable starter recipes are available in this initial release, but public evidence of actual recurring results and feedback is pending.
-Conversation-inspired video: in development; no public demo claimed.
