@@ -1,0 +1,5 @@
+# Feedback and self-maintenance
+Use a small record per meaningful asset or change: asset identifier, canonical URL, source revision, release status, rights status, observed feedback and observation window, incremental human minutes, actual additional cost, next decision. Missing measurements remain unknown. Keep private operational records separate from public evidence.
+Decisions: retain, improve, defer, retire from catalog (without deleting upstream assets), or no change. Compare similar outputs and observation windows; avoid treating impressions as proof of usefulness. A public catalog update must link to verified public artifacts and must not reveal private context.
+Run maintenance with the host's existing authorized schedule, or manually. The default workflow produces a reviewable patch; automated publication requires a separately authorized scope. No new paid service is required by these instructions.
+Status: instruction-level implementation only; no scheduled maintenance or cross-provider integration has been tested.
