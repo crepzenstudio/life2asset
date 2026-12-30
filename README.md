@@ -3,6 +3,21 @@
 
 An open, tool-agnostic approach to turning everyday AI conversations, discoveries and activities into lasting digital assets, without a separate content creation routine.
 
+## Try it in your existing AI assistant
+
+No new app, account or separate content-creation routine. Give an assistant that can read repository files the following prompt, or copy the relevant skill into your preferred tool:
+
+> Read [AGENTS.md](https://github.com/crepzenstudio/life2asset/blob/main/AGENTS.md) and the Life2Asset core skill. Based only on the context I am authorized to share, identify one idea that could become a useful digital asset. Choose the smallest worthwhile format, explain its audience and evidence, and prepare a private draft or a reversible next step. Exclude private information and unsupported claims. If nothing qualifies, do nothing. Do not publish, install anything, or spend money without my authorization.
+
+| Agent skill | Use it to |
+| --- | --- |
+| [Core](skills/life2asset-core/SKILL.md) | Find a worthwhile asset and select the right format |
+| [Discovery](skills/life2asset-discovery/SKILL.md) | Find relevant and unexpected opportunities |
+| [Social publishing](skills/life2asset-social-publishing/SKILL.md) | Prepare reviewable, useful social drafts |
+| [Maintenance](skills/life2asset-maintenance/SKILL.md) | Verify releases, observe feedback and improve selectively |
+
+These are portable instructions in the [Agent Skills format](docs/agent-integration.md), not an installed integration. If your assistant cannot read linked files, provide the relevant Markdown manually. Host-specific skill loading, scheduling and end-to-end execution require separate verification.
+
 ## Start here
 - [Core workflow](docs/core-workflow.md): discover and route valuable ideas from ordinary AI interactions.
 - [Showcases](showcases/README.md): existing real-world assets and evidence.
