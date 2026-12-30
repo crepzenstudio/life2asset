@@ -1,0 +1,26 @@
+# Life2Asset
+**Live normally. Create continuously.**
+
+An open, tool-agnostic approach to turning everyday AI conversations, discoveries and activities into lasting digital assets, without a separate content creation routine.
+
+## Start here
+- [Core workflow](docs/core-workflow.md): discover and route valuable ideas from ordinary AI interactions.
+- [Showcases](showcases/README.md): existing real-world assets and evidence.
+- [Discovery radar](recipes/discovery-radar.md): find useful opportunities beyond your current interests.
+- [Social publishing](recipes/social-publishing.md): turn approved insights into useful public posts.
+
+Use an AI assistant with appropriate context access and, optionally, scheduled execution. No custom runtime is required for these starter recipes. Official connectors or APIs can be added where supported. Manual execution is a valid fallback.
+
+## Maintenance
+See [feedback and self-maintenance](docs/feedback-loop.md) for evidence-based updates and the maintenance skill. Automated public writes are not enabled by default.
+
+## Principles
+Reuse mature tools; discover value before generating; publish selectively; preserve privacy; measure incremental human effort and real outcomes. Never assume complete access to past conversations. Never publish private conversations, third-party confidential information or unverified claims. No new paid services are required by the recipes themselves, but provider limits and subscription requirements vary.
+
+## Roadmap
+Conversation-inspired audio/video, reusable digital assets, and feedback-driven maintenance. These are planned showcase categories, not claims of verified capabilities. Additional public examples will be added after review.
+
+Life2Asset is a working name. This is an independent project, not affiliated with any AI or publishing provider.
+
+## License
+[MIT](LICENSE) for this repository's original documentation, recipes and skills. Linked projects and assets retain their own licenses.
