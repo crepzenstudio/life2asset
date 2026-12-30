@@ -1,0 +1,4 @@
+# Core workflow
+The core is a portable editorial decision procedure, not a new runtime. Start with authorized everyday context; discover candidate value; filter for privacy and rights; route to an appropriate asset format; produce with existing skills and tools; review; publish only within authorization; learn from permitted feedback.
+The first supported draft routes are discovery and social publishing. Video, articles, software and digital assets are candidate routes, not implemented integrations. Use the host's scheduler if supported and explicitly configured. Measure additional human minutes, accepted outputs, costs and actual audience response. Avoid optimizing output volume.
+Verification: the core instructions and synthetic examples are prepared for testing; no live cross-provider or autonomous end-to-end validation is claimed.
