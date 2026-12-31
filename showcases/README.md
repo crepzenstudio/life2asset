@@ -29,5 +29,12 @@ The experiment started from everyday English conversation and curiosity about cr
 
 **Evidence and limits:** the pilot is a completed 1080p video with synthetic dialogue, scene changes and subtitles, published on December 31, 2026. The human approved the final work, and YouTube processing and initial policy checks completed. This proves an individual conversation-inspired production workflow, not that arbitrary conversations can automatically become high-quality films, that the public viewer will respond, or that a long-form video has already been validated. The work does not distribute the underlying character, voice assets or production sources; their rights remain separate from Life2Asset's MIT license.
 
+## Yury Multiverse — one idea, two visual worlds (published first comic)
+[One More Project, English illustrated edition on X](https://twitter.com/YuryCrepZen/status/2138506073027850554) is an original fictional miniature about the difference between multiplying projects and actually connecting with people. It started with everyday conversation and a question about prioritization, not a dedicated comic-writing session.
+
+The same four beats were rendered twice: a CPU-based procedural pixel character using SpriteKiln and an original gouache/graphic-novel illustration. Both have independent English and Japanese lettering layers; the illustrated version was chosen for public release. The published post links back to the [full-length audio editions of Yury on AIr](https://yurycrepzen.substack.com/s/yury-on-air). The file upload and sent image-bearing post were verified through the connected publishing route. Audience response is not yet known.
+
+[Reusable visual storytelling recipe](../recipes/visual-storytelling.md) — design the story first, choose a style for its contribution, preserve the art and lettering separately, and publish only the worthwhile version. Private original character assets and artwork are not redistributed by this repository.
+
 ## Other candidate showcases
 Discovery radar and social publishing: portable starter recipes are available in this initial release, but public evidence of actual recurring results and feedback is pending.
