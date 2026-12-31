@@ -23,6 +23,7 @@ These are portable instructions in the [Agent Skills format](docs/agent-integrat
 - [Showcases](showcases/README.md): existing real-world assets and evidence.
 - [Discovery radar](recipes/discovery-radar.md): find useful opportunities beyond your current interests.
 - [Social publishing](recipes/social-publishing.md): turn approved insights into useful public posts.
+- [Conversation editions](recipes/conversation-editions.md): preserve a source conversation and publish distinct audio, cinematic and essay editions when they add value.
 - [Visual storytelling](recipes/visual-storytelling.md): turn one insight into a multilingual fictional comic or illustration, with separate editable art and text.
 
 Use an AI assistant with appropriate context access and, optionally, scheduled execution. No custom runtime is required for these starter recipes. Official connectors or APIs can be added where supported. Manual execution is a valid fallback.
