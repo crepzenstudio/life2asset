@@ -29,6 +29,11 @@ The experiment started from everyday English conversation and curiosity about cr
 
 **Evidence and limits:** the pilot is a completed 1080p video with synthetic dialogue, scene changes and subtitles, published on December 31, 2026. The human approved the final work, and YouTube processing and initial policy checks completed. This proves an individual conversation-inspired production workflow, not that arbitrary conversations can automatically become high-quality films, that the public viewer will respond, or that a long-form video has already been validated. The work does not distribute the underlying character, voice assets or production sources; their rights remain separate from Life2Asset's MIT license.
 
+## Yury on AIr — one source, multiple editions
+[Six full-length audio episodes](https://yurycrepzen.substack.com/s/yury-on-air) (approximately 127 minutes) were published on the existing Substack publication. Two shorter cinematic editions are public: [episode 5](https://youtu.be/npgXsswv3uA) and [episode 6](https://youtu.be/r3hHKjPPlUY). The original source and audio packets were protected, and the shorter films were edited for their own viewing experience. The [Spotify show](https://open.spotify.com/show/73PKj2Ap4WGmKF2B7g8q1W) has an accepted RSS submission; availability of all episodes remains unverified, and Apple Podcasts submission is pending.
+
+[Conversation editions recipe](../recipes/conversation-editions.md) — an actual source-to-publication workflow for audio, shorter visuals and essays; audience reach is not yet established. No recordings or private source material are redistributed.
+
 ## Yury Multiverse — one idea, two visual worlds (published first comic)
 [One More Project, English illustrated edition on X](https://twitter.com/YuryCrepZen/status/2138506073027850554) is an original fictional miniature about the difference between multiplying projects and actually connecting with people. It started with everyday conversation and a question about prioritization, not a dedicated comic-writing session.
 
