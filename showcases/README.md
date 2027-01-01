@@ -12,6 +12,12 @@ An original toy-style modular avatar kit with editable Blender geometry, VRM and
 
 Illustrates converting an AI-assisted creative project into a reusable digital asset. The upstream README reports tested Blender/VRM export and reimport, 21 humanoid bones and 13 expression preset groups. These claims are upstream-reported, not independently rerun here. Requires an execution-capable agent for natural-language customization; ordinary chat-only execution and unrestricted prompt-to-mesh are unverified. Custom license, not OSI-approved; link to upstream rather than redistribute.
 
+## Yury Creation Lab — reusable asset to recorded demonstration
+
+[![Watch the actual outfit change with AI Yury](https://i.ytimg.com/vi/60DP8Ccyk4M/mqdefault.jpg)](https://youtu.be/60DP8Ccyk4M)
+
+[Watch the published 97-second ToviForm Creation Lab walkthrough](https://youtu.be/60DP8Ccyk4M). A real natural-language outfit-change task produced two editable derivatives; an AI-assisted avatar presenter explains the same-character checks and the limits of structural validation. This turns an existing reusable asset into a concrete visual example for new users. Voice and character sources are not distributed here; the original kit keeps its separate license. The recorded video is not a live stream or evidence of audience adoption.
+
 ## Yury on AIr — conversation to animated story (published pilot)
 
 [![Watch Where Are You, Aira? on YouTube](https://i.ytimg.com/vi/iG2Y4E0Ekwg/mqdefault.jpg)](https://youtu.be/iG2Y4E0Ekwg)
@@ -30,7 +36,7 @@ The experiment started from everyday English conversation and curiosity about cr
 **Evidence and limits:** the pilot is a completed 1080p video with synthetic dialogue, scene changes and subtitles, published on December 31, 2026. The human approved the final work, and YouTube processing and initial policy checks completed. This proves an individual conversation-inspired production workflow, not that arbitrary conversations can automatically become high-quality films, that the public viewer will respond, or that a long-form video has already been validated. The work does not distribute the underlying character, voice assets or production sources; their rights remain separate from Life2Asset's MIT license.
 
 ## Yury on AIr — one source, multiple editions
-[Six full-length audio episodes](https://yurycrepzen.substack.com/s/yury-on-air) (approximately 127 minutes) were published on the existing Substack publication. Two shorter cinematic editions are public: [episode 5](https://youtu.be/npgXsswv3uA) and [episode 6](https://youtu.be/r3hHKjPPlUY). The original source and audio packets were protected, and the shorter films were edited for their own viewing experience. The [Spotify show](https://open.spotify.com/show/73PKj2Ap4WGmKF2B7g8q1W) has an accepted RSS submission; availability of all episodes remains unverified, and Apple Podcasts submission is pending.
+[Six full-length audio episodes](https://yurycrepzen.substack.com/s/yury-on-air) (approximately 127 minutes) were published on the existing Substack publication. Four shorter cinematic editions are public: [episode 3](https://youtu.be/5CACWXgAkmc), [episode 4](https://youtu.be/SqnB-xxl2vU), [episode 5](https://youtu.be/npgXsswv3uA) and [episode 6](https://youtu.be/r3hHKjPPlUY). The original source and audio packets were protected, and the shorter films were edited for their own viewing experience. The [Spotify show](https://open.spotify.com/show/73PKj2Ap4WGmKF2B7g8q1W) lists all six episodes. Apple Podcasts submission remains pending.
 
 [Conversation editions recipe](../recipes/conversation-editions.md) — an actual source-to-publication workflow for audio, shorter visuals and essays; audience reach is not yet established. No recordings or private source material are redistributed.
 
