@@ -14,9 +14,11 @@ Illustrates converting an AI-assisted creative project into a reusable digital a
 
 ## Yury Creation Lab — reusable asset to recorded demonstration
 
-[![Watch the actual outfit change with AI Yury](https://i.ytimg.com/vi/60DP8Ccyk4M/mqdefault.jpg)](https://youtu.be/60DP8Ccyk4M)
+[![Watch the actual outfit change](https://i.ytimg.com/vi/60DP8Ccyk4M/mqdefault.jpg)](https://youtu.be/60DP8Ccyk4M)
 
 [Watch the published 97-second ToviForm Creation Lab walkthrough](https://youtu.be/60DP8Ccyk4M). A real natural-language outfit-change task produced two editable derivatives; an AI-assisted avatar presenter explains the same-character checks and the limits of structural validation. This turns an existing reusable asset into a concrete visual example for new users. Voice and character sources are not distributed here; the original kit keeps its separate license. The recorded video is not a live stream or evidence of audience adoption.
+
+[Watch the shorter outfit-change demonstration](https://youtube.com/shorts/fKZdiIpeRpo). This vertical edit shows the same practical change in a format designed for discovery; its related-video link points viewers to the full walkthrough. It is a separate edition, not a new avatar or a new experiment with independent evidence of adoption. Whether viewers continue to the walkthrough or download the kit is not yet established.
 
 ## Yury on AIr — conversation to animated story (published pilot)
 
