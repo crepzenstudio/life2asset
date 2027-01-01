@@ -30,6 +30,9 @@ These are portable instructions in the [Agent Skills format](docs/agent-integrat
 
 Use an AI assistant with appropriate context access and, optionally, scheduled execution. No custom runtime is required for these starter recipes. Official connectors or APIs can be added where supported. Manual execution is a valid fallback.
 
+## Share what worked (or didn't)
+If you tried a recipe or skill, you can [leave feedback or open an issue](https://github.com/crepzenstudio/life2asset/issues). Tell us which recipe you tried, which assistant or tool you used, and what worked or got in your way. A short note is enough. Please leave private conversations, credentials and personal details out; use a made-up example if needed.
+
 ## Maintenance
 See [feedback and self-maintenance](docs/feedback-loop.md) for evidence-based updates and the maintenance skill. Automated public writes are not enabled by default.
 
