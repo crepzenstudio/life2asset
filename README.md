@@ -5,7 +5,9 @@ An open, tool-agnostic approach to turning everyday AI conversations, discoverie
 
 ## Try it in your existing AI assistant
 
-No new app, account or separate content-creation routine. Give an assistant that can read repository files the following prompt, or copy the relevant skill into your preferred tool:
+[**Try the free Life2Asset skill pack on Agensi**](https://www.agensi.io/skills/life2asset-everyday-ai-to-digital-assets), with a visual walkthrough and an example. If you try it, honest feedback about what did or did not work is welcome; a review is optional.
+
+Or use these repository files directly. No new app, account or separate content-creation routine. Give an assistant that can read repository files the following prompt, or copy the relevant skill into your preferred tool:
 
 > Read [AGENTS.md](https://github.com/crepzenstudio/life2asset/blob/main/AGENTS.md) and the Life2Asset core skill. Based only on the context I am authorized to share, identify one idea that could become a useful digital asset. Choose the smallest worthwhile format, explain its audience and evidence, and prepare a private draft or a reversible next step. Exclude private information and unsupported claims. If nothing qualifies, do nothing. Do not publish, install anything, or spend money without my authorization.
 
