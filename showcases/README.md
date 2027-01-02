@@ -49,5 +49,8 @@ The same four beats were rendered twice: a CPU-based procedural pixel character 
 
 [Reusable visual storytelling recipe](../recipes/visual-storytelling.md) — design the story first, choose a style for its contribution, preserve the art and lettering separately, and publish only the worthwhile version. Private original character assets and artwork are not redistributed by this repository.
 
+## One recorded game run — short-video distribution experiment
+[Six Moves to 2048 on YouTube Shorts](https://youtube.com/shorts/00GCjNfknRg) and [the same edit on TikTok](https://www.tiktok.com/@yury_prj/video/7725994402056883463) show an actual six-move sequence reaching 2048, presented by a virtual character. The approved 15.833-second vertical master was reused unchanged across both platforms; the video is a recorded edit, not a live broadcast. The original 2048 game is credited to [Gabriele Cirulli (MIT)](https://github.com/gabrielecirulli/2048). Publication was verified; the two audiences and conversion into meaningful connections have not yet been compared. This is a small distribution experiment, not evidence that every game or platform is suitable for growth.
+
 ## Other candidate showcases
 Discovery radar and social publishing: portable starter recipes are available in this initial release, but public evidence of actual recurring results and feedback is pending.
